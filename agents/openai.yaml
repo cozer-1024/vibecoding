@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "Vibecoding Engineering Workflow"
+  short_description: "按你的架构优先方法完成真源审计、中途接管、证据化排障、实现验收、文档回写和防漂移锁定"
+  default_prompt: "Use $Vibecoding-engineering-workflow to audit current truth, run mid-project adoption if governance/source truth is missing, lock the owner/source boundary, use evidence-backed debugging for bugs, design the single path, implement, verify, update docs, and produce handoff/drift checks."
+
